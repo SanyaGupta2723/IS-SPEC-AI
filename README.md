@@ -1,4 +1,4 @@
-# 🇮🇳 IS-SPEC
+[# 🇮🇳 IS-SPEC
 ## AI-Powered Indian Standards Recommendation & Compliance Assistant
 
 > **Intelligent Standards Discovery for Procurement & Compliance**
@@ -70,3 +70,4 @@ User Requirement / Tender Document
       Explanation Generation
                 ↓
           Human Review
+](https://github.com/SanyaGupta2723/IS-SPEC-AI)
